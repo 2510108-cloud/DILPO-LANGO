@@ -1,38 +1,152 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DIPLO- LANGO</title>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIPLO- LANGO | Diplomatic Language Learning</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
 :root{--ink:#25294f;--muted:#7d819e;--purple:#786ce8;--pink:#ff91b5;--yellow:#ffd66b;--mint:#8ce0ce;--line:#ecebfa}
-*{box-sizing:border-box}body{margin:0;background:#fbfaff;color:var(--ink);font-family:Nunito,sans-serif}button{font:inherit;cursor:pointer;border:0}.shell{max-width:1160px;margin:auto;padding:24px 28px 55px}
+*{box-sizing:border-box}body{margin:0;background:#fbfaff;color:var(--ink);font-family:Nunito,Arial,sans-serif}button{font:inherit;cursor:pointer;border:0}.shell{max-width:1200px;margin:auto;padding:24px 28px 55px}
 header{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px}.mark{width:39px;height:39px;border-radius:14px;background:linear-gradient(135deg,#786ce8,#b0a6ff);display:grid;place-items:center;color:white;font-size:22px;box-shadow:0 7px 18px #8275e744}.tag{background:#f0efff;color:#7568d9;padding:8px 13px;border-radius:30px;font-size:11px;font-weight:900;letter-spacing:.5px}
-.hero{background:linear-gradient(115deg,#7165df,#9288ef 65%,#b2a5f4);border-radius:28px;padding:34px 38px;color:white;position:relative;overflow:hidden;box-shadow:0 15px 35px #776be733}.hero:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#ffffff18;right:30px;top:-135px}.hero-in{position:relative;z-index:1;max-width:700px}.eyebrow{font-size:11px;font-weight:900;letter-spacing:1.8px;opacity:.85}.hero h1{font-size:38px;line-height:1.12;margin:10px 0;letter-spacing:-1px}.hero p{line-height:1.7;font-size:14px;color:#f4f2ff;margin:0}.globe{position:absolute;right:8%;top:35px;font-size:65px;z-index:1}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#ffffff20;border:1px solid #ffffff30;border-radius:13px;padding:9px 13px;font-size:11px}.stat b{font-size:16px;margin-right:5px}
+.hero{background:linear-gradient(115deg,#7165df,#9288ef 65%,#b2a5f4);border-radius:28px;padding:34px 38px;color:white;position:relative;overflow:hidden;box-shadow:0 15px 35px #776be733}.hero:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#ffffff18;right:30px;top:-135px}.hero-in{position:relative;z-index:1;max-width:760px}.eyebrow{font-size:11px;font-weight:900;letter-spacing:1.8px;opacity:.85}.hero h1{font-size:38px;line-height:1.12;margin:10px 0;letter-spacing:-1px}.hero p{line-height:1.7;font-size:14px;color:#f4f2ff;margin:0}.globe{position:absolute;right:8%;top:35px;font-size:65px;z-index:1}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#ffffff20;border:1px solid #ffffff30;border-radius:13px;padding:9px 13px;font-size:11px}.stat b{font-size:16px;margin-right:5px}
 .head{margin:28px 0 13px}.head h2{font-size:20px;margin:0}.head p{font-size:12px;color:var(--muted);margin:4px 0 0}.countries{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.country{background:white;border:1.5px solid var(--line);border-radius:18px;padding:14px;text-align:left;transition:.18s;box-shadow:0 5px 16px #34305a08}.country:hover{transform:translateY(-3px)}.country.active{border:2px solid var(--purple);background:#f6f4ff;box-shadow:0 7px 18px #786ce826}.flag{font-size:27px}.country h3{font-size:13px;margin:7px 0 1px}.country small{font-size:10px;color:var(--muted)}
-.columns{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:17px}.panel{background:white;border:1px solid var(--line);border-radius:21px;padding:21px;box-shadow:0 6px 20px #34305a07}.panel h3{margin:0;font-size:17px}.sub{font-size:11px;color:var(--muted);margin:5px 0 16px}.paths{display:flex;gap:8px;flex-wrap:wrap}.path{background:#f2f0ff;color:#6259bd;border-radius:12px;padding:8px 11px;font-size:11px;font-weight:900}.path small{display:block;color:#8a86c4;font-size:10px}
-.lesson{background:#fff9ec;border:1px solid #ffedc4;border-radius:17px;padding:16px;margin-top:15px}.lesson-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:900}.pill{font-size:9px;color:#9b7217;background:#ffedbd;border-radius:20px;padding:6px 9px}.lesson h4{margin:12px 0 5px;font-size:15px}.phrase{font-size:23px;font-weight:900;margin:12px 0 4px;color:#292b55;overflow-wrap:anywhere}.translation{font-size:14px;color:#555b7c;font-weight:800}.pronounce{font-size:10px;color:#9294a9;margin-top:5px}.note{font-size:10px;color:#8a7952;margin-top:11px;line-height:1.5}.actions{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}.primary,.secondary{border-radius:11px;padding:10px 14px;font-size:11px;font-weight:900}.primary{background:var(--purple);color:white;box-shadow:0 5px 12px #7568e833}.secondary{background:#f1f0ff;color:#6259bd}
+.columns{display:grid;grid-template-columns:1.35fr .65fr;gap:16px;margin-top:17px}.panel{background:white;border:1px solid var(--line);border-radius:21px;padding:21px;box-shadow:0 6px 20px #34305a07}.panel h3{margin:0;font-size:17px}.sub{font-size:11px;color:var(--muted);margin:5px 0 16px}.paths{display:flex;gap:8px;flex-wrap:wrap}.path{background:#f2f0ff;color:#6259bd;border-radius:12px;padding:9px 12px;font-size:11px;font-weight:900}.path small{display:block;color:#8a86c4;font-size:10px}.path.active{background:#7568e8;color:white}.path.active small{color:#efedff}
+.stagebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.stage{background:#f3f2fa;color:#777b98;padding:9px 12px;border-radius:11px;font-size:11px;font-weight:900}.stage.active{background:#25294f;color:white}.stage span{opacity:.7;margin-right:4px}
+.lesson{background:#fff9ec;border:1px solid #ffedc4;border-radius:17px;padding:17px;margin-top:13px}.lesson-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:900}.pill{font-size:9px;color:#9b7217;background:#ffedbd;border-radius:20px;padding:6px 9px}.lesson h4{margin:12px 0 5px;font-size:15px}.lesson-desc{font-size:11px;line-height:1.6;color:#88764e;margin-bottom:12px}
+.phrase-card{background:#fff;border:1px solid #f1e7ce;border-radius:13px;padding:13px;margin-top:10px}.phrase-num{font-size:9px;font-weight:900;letter-spacing:.7px;color:#9a8b68;margin-bottom:6px}.target{font-size:21px;font-weight:900;color:#292b55;line-height:1.45;overflow-wrap:anywhere}.phonetic{font-size:11px;color:#786ce8;margin-top:5px}.details{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:11px}.detail{background:#f8f7ff;border-radius:10px;padding:9px 10px;min-width:0}.detail.ko{background:#f1fbf8}.detail-label{font-size:9px;color:#888ba6;font-weight:900;letter-spacing:.3px}.detail-value{font-size:12px;font-weight:800;line-height:1.5;margin-top:3px;overflow-wrap:anywhere}.detail-pron{font-size:10px;color:#9698ac;line-height:1.45;margin-top:3px}
+.actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.primary,.secondary{border-radius:11px;padding:10px 14px;font-size:11px;font-weight:900}.primary{background:var(--purple);color:white;box-shadow:0 5px 12px #7568e833}.secondary{background:#f1f0ff;color:#6259bd}
 .progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin-top:16px}.bar{height:8px;background:#efeff8;border-radius:20px;overflow:hidden;margin-top:7px}.fill{height:100%;width:0;background:linear-gradient(90deg,#8b7df0,#ff91b5);transition:.3s}
 .mini{background:#f1fbf8;border:1px solid #d8f3eb;border-radius:15px;padding:14px;margin-top:12px}.mini strong{font-size:11px}.mini p{font-size:11px;line-height:1.6;color:#54766f;margin:5px 0 0}.pink{background:#fff5f8;border-color:#ffe0ea}.tabs{display:flex;gap:7px;margin-top:18px;flex-wrap:wrap}.tab{background:#f0eff8;color:#727794;padding:8px 12px;border-radius:10px;font-size:10px;font-weight:900}.tab.active{background:#25294f;color:white}.view{display:none;margin-top:12px}.view.active{display:block}.insight{background:#f7f5ff;border-radius:14px;padding:15px;font-size:11px;line-height:1.8;color:#565b7d}.insight b{color:#4941a0}.footer{text-align:center;color:#a0a2b7;font-size:10px;margin-top:26px}
-@media(max-width:800px){.countries{grid-template-columns:repeat(3,1fr)}.columns{grid-template-columns:1fr}.globe{right:5%;font-size:48px}}@media(max-width:500px){.shell{padding:15px}.hero{padding:25px 22px}.hero h1{font-size:30px}.globe{opacity:.25;right:10px;top:15px}.countries{grid-template-columns:repeat(2,1fr)}.tag{font-size:9px}}
-</style></head><body><div class="shell">
+@media(max-width:850px){.countries{grid-template-columns:repeat(3,1fr)}.columns{grid-template-columns:1fr}.globe{right:5%;font-size:48px}}@media(max-width:550px){.shell{padding:15px}.hero{padding:25px 22px}.hero h1{font-size:30px}.globe{opacity:.25;right:10px;top:15px}.countries{grid-template-columns:repeat(2,1fr)}.tag{font-size:9px}.details{grid-template-columns:1fr}.target{font-size:18px}}
+</style></head>
+<body><div class="shell">
 <header><div class="brand"><div class="mark">✦</div>DIPLO- LANGO</div><div class="tag">LANGUAGE · DIPLOMACY · SIGNALS</div></header>
-<section class="hero"><div class="hero-in"><div class="eyebrow">A LITTLE LANGUAGE, A BIGGER WORLD</div><h1>Speak beyond borders.<br>Understand the signal.</h1><p>국가의 관점에서 외국어를 배우고, 정상 간 언어 선택이 국제 관계에서 어떤 의미를 가질 수 있는지 탐색하는 외교 언어 학습 공간입니다.</p><div class="stats"><div class="stat"><b>5</b> UN Security Council P5</div><div class="stat"><b>7</b> learning languages</div><div class="stat"><b>01</b> diplomatic mission</div></div></div><div class="globe">🌐</div></section>
+<section class="hero"><div class="hero-in"><div class="eyebrow">A LITTLE LANGUAGE, A BIGGER WORLD</div><h1>Speak beyond borders.<br>Understand the signal.</h1><p>국가의 관점에서 외국어를 배우고, 정상 간 언어 선택이 국제 관계에서 어떤 의미를 가질 수 있는지 탐색하는 외교 언어 학습 공간입니다.</p><div class="stats"><div class="stat"><b>5</b> UN Security Council P5</div><div class="stat"><b>7</b> learning languages</div><div class="stat"><b>3</b> diplomatic stages</div></div></div><div class="globe">🌐</div></section>
 <div class="head"><h2>Choose your country's perspective</h2><p>학습의 출발점이 될 국가를 선택하세요.</p></div><div class="countries" id="countries"></div>
-<div class="columns"><section class="panel"><h3 id="courseTitle">Your language route</h3><div class="sub" id="courseSub">국가를 선택하면 추천 학습 언어가 표시됩니다.</div><div class="paths" id="paths"></div>
-<div class="lesson"><div class="lesson-top"><span>MISSION 01 · FIRST CONTACT</span><span class="pill">BEGINNER</span></div><h4>외교 현장에서 첫인사 건네기</h4><div class="phrase" id="phrase"></div><div class="translation" id="translation"></div><div class="pronounce" id="pronounce"></div><div class="note" id="note"></div><div class="actions"><button class="primary" id="next">다음 표현 배우기 →</button><button class="secondary" id="done">학습 완료 ✓</button></div></div>
-<div class="progress-label"><span>오늘의 학습 진행도</span><b id="progressText">0 / 3</b></div><div class="bar"><div class="fill" id="fill"></div></div></section>
-<aside class="panel"><h3>Diplomatic learning map</h3><div class="sub">국가별 학습 방향은 탐구를 위한 제안입니다.</div><div class="mini"><strong>🎯 Why this language?</strong><p id="why"></p></div><div class="mini pink"><strong>💡 Learning tip</strong><p id="tip">단어를 외우는 데서 그치지 말고, 실제 외교 상황에서 상대에게 어떤 인상을 줄 수 있을지 생각해 보세요.</p></div><div class="tabs"><button class="tab active" data-tab="signal">SIGNAL THEORY</button><button class="tab" data-tab="about">ABOUT</button></div><div class="view active" id="signal"><div class="insight">외국어 구사 능력이나 상대 언어를 사용하려는 노력은 상대에 대한 관심·존중·협력 의지를 전달하는 <b>보조적 신호</b>가 될 수 있습니다. 그러나 언어 능력만으로 국가의 실제 의도를 단정할 수는 없습니다. 외교적 발언과 정책 행동을 함께 살펴야 합니다.</div></div><div class="view" id="about"><div class="insight">DIPLO- LANGO는 유엔 안전보장이사회 5개 상임이사국의 관점에서 외국어 학습을 체험하도록 구성한 학습 시안입니다. 제시된 언어 우선순위는 공식 정부 교육과정이 아니라 국제 관계를 바탕으로 한 탐구용 제안입니다.</div></div></aside></div><div class="footer">DIPLO- LANGO · Learn a language. Read the world. ✦</div></div>
+<div class="columns"><section class="panel"><h3 id="courseTitle">Your language route</h3><div class="sub" id="courseSub">국가를 선택하면 추천 학습 언어가 표시됩니다.</div><div class="paths" id="paths"></div><div class="stagebar" id="stages"></div>
+<div class="lesson"><div class="lesson-top"><span id="mission">MISSION 01 · FIRST CONTACT</span><span class="pill" id="level">BEGINNER</span></div><h4 id="stageTitle">외교 현장에서 첫인사 건네기</h4><div class="lesson-desc" id="stageDesc"></div><div id="phrases"></div>
+<div class="actions"><button class="secondary" id="prev">← 이전 단계</button><button class="primary" id="done">이 단계 학습 완료 ✓</button><button class="secondary" id="next">다음 단계 →</button></div></div>
+<div class="progress-label"><span>선택한 언어의 학습 진행도</span><b id="progressText">0 / 3</b></div><div class="bar"><div class="fill" id="fill"></div></div></section>
+<aside class="panel"><h3>Diplomatic learning map</h3><div class="sub">국가별 학습 방향은 탐구를 위한 제안입니다.</div><div class="mini"><strong>🎯 Why this language?</strong><p id="why"></p></div><div class="mini pink"><strong>💡 How to use this course</strong><p id="tip">국가를 선택하고 학습 언어와 단계를 바꿔 보세요. 각 표현은 학습 대상 언어, 학습자의 자국어, 한국어를 나란히 비교할 수 있도록 구성했습니다.</p></div><div class="tabs"><button class="tab active" data-tab="signal">SIGNAL THEORY</button><button class="tab" data-tab="about">ABOUT</button></div><div class="view active" id="signal"><div class="insight">외국어 구사 능력이나 상대 언어를 사용하려는 노력은 상대에 대한 관심·존중·협력 의지를 전달하는 <b>보조적 신호</b>가 될 수 있습니다. 그러나 언어 능력만으로 국가의 실제 의도를 단정할 수는 없습니다. 외교적 발언과 정책 행동을 함께 살펴야 합니다.</div></div><div class="view" id="about"><div class="insight">DIPLO- LANGO는 유엔 안전보장이사회 5개 상임이사국의 관점에서 외국어 학습을 체험하도록 구성한 학습 시안입니다. 제시된 언어 우선순위는 공식 정부 교육과정이 아니라 국제 관계를 바탕으로 한 탐구용 제안입니다. 한국어 발음은 학습 보조용 근사 표기이며 실제 발음과 차이가 있을 수 있습니다.</div></div></aside></div><div class="footer">DIPLO- LANGO · Learn a language. Read the world. ✦</div></div>
 <script>
-const D={
-US:{flag:'🇺🇸',name:'United States',native:'English',langs:[['🇪🇸 Spanish','스페인어']],why:'미국과 중남미의 인적·경제적 교류, 이민 및 지역 외교를 고려하면 스페인어는 실용적인 학습 후보가 됩니다.',tip:'영어를 모국어로 사용하는 학습자 관점이므로 스페인어 표현의 뜻은 영어로 제시합니다.',p:[['Hola, mucho gusto.','Hello, nice to meet you.','올라, 무초 구스토','처음 만난 상대에게 정중하게 인사할 때'],['¿Podemos trabajar juntos?','Can we work together?','뽀데모스 뜨라바하르 훈또스','협력 가능성을 타진할 때'],['Gracias por su cooperación.','Thank you for your cooperation.','그라시아스 뽀르 수 꼬오뻬라시온','협력에 감사를 전할 때']]},
-UK:{flag:'🇬🇧',name:'United Kingdom',native:'English',langs:[['🇫🇷 French','프랑스어'],['🌙 Arabic','아랍어']],why:'유럽 국가들과의 외교·문화적 교류, 중동 및 아랍어권 국가들과의 국제 관계를 고려한 학습 후보입니다.',tip:'영어권 학습자에게 프랑스어와 아랍어의 의미를 영어로 연결해 학습하도록 구성했습니다.',p:[['Bonjour, enchanté.','Hello, pleased to meet you.','봉주흐, 앙샹떼','프랑스어로 정중하게 첫인사하기'],['Nous pouvons coopérer.','We can cooperate.','누 뿌봉 꼬오뻬헤','협력 의사를 표현하기'],['Merci pour votre accueil.','Thank you for your welcome.','메흐씨 뿌흐 보뜨흐 아꿰이','환대에 감사하기']]},
-FR:{flag:'🇫🇷',name:'France',native:'Français',langs:[['🌙 Arabic','아랍어'],['🇨🇳 Chinese','중국어']],why:'프랑스어권 및 아랍어권 지역과의 역사적·외교적 관계, 중국과의 경제·외교 관계를 고려한 학습 후보입니다.',tip:'프랑스의 관점에서는 학습 언어의 뜻을 프랑스어로 확인합니다.',p:[['مرحباً، تشرفت بلقائك.','Bonjour, ravi(e) de vous rencontrer.','마르하반, 타샤라프투 빌리까이카','아랍어로 정중하게 첫인사하기'],['يمكننا التعاون.','Nous pouvons coopérer.','윰키누나 앗타아운','협력 의사를 표현하기'],['شكراً على تعاونكم.','Merci pour votre coopération.','슈크란 알라 타아우니쿰','협력에 감사하기']]},
-CN:{flag:'🇨🇳',name:'China',native:'中文',langs:[['🇬🇧 English','영어'],['🇷🇺 Russian','러시아어']],why:'영어는 국제 외교·경제 활동에서 폭넓게 쓰이며, 러시아어는 양국 간 외교 및 지역 협력 맥락에서 학습 후보가 될 수 있습니다.',tip:'중국어를 모국어로 하는 학습자 관점으로 뜻을 중국어 간체로 제공합니다.',p:[['Hello, it is a pleasure to meet you.','你好，很高兴见到你。','헬로, 잇 이즈 어 플레저 투 밋 유','영어로 정중하게 첫인사하기'],['We look forward to working together.','我们期待开展合作。','위 룩 포워드 투 워킹 투게더','협력 기대를 표현하기'],['Thank you for your cooperation.','感谢您的合作。','땡큐 포 유어 코오퍼레이션','협력에 감사하기']]},
-RU:{flag:'🇷🇺',name:'Russia',native:'Русский',langs:[['🇨🇳 Chinese','중국어'],['🇮🇳 Hindi','힌디어']],why:'중국과의 인접성 및 경제·외교 협력, 인도와의 관계를 고려해 중국어와 힌디어를 학습 후보로 제시합니다.',tip:'러시아의 관점에서 중국어·힌디어 표현의 뜻을 러시아어로 확인하도록 구성했습니다.',p:[['你好，很高兴认识你。','Здравствуйте, приятно познакомиться.','니하오, 헌 까오싱 런스 니','중국어로 정중하게 첫인사하기'],['我们可以合作。','Мы можем сотрудничать.','워먼 커이 허쭈어','협력 의사를 표현하기'],['感谢您的合作。','Спасибо за ваше сотрудничество.','간시에 닌더 허쭈어','협력에 감사하기']]}
+/* Every course has: target-language expression / learner's native-language meaning / target phrase's native-script-friendly pronunciation guide / Korean meaning / Korean pronunciation. */
+const stageNames=[
+ {name:'첫 만남과 의전',en:'FIRST CONTACT & PROTOCOL',level:'BEGINNER',desc:'정상회담·국제회의에서 처음 만난 상대에게 예의를 갖추고 인사를 나누는 단계입니다.'},
+ {name:'협력 의사 전달',en:'DIALOGUE & COOPERATION',level:'INTERMEDIATE',desc:'공동 관심사를 확인하고 협력 가능성 및 상호 존중의 태도를 표현하는 단계입니다.'},
+ {name:'협상과 공동 입장',en:'NEGOTIATION & JOINT POSITION',level:'ADVANCED',desc:'의견 차이를 조율하고 합의의 조건과 후속 협의를 외교적으로 제안하는 단계입니다.'}
+];
+const translations={
+ en:[
+ ['Hello, it is a pleasure to meet you.','Thank you for welcoming our delegation.'],
+ ['We value our partnership.','We are ready to explore areas of cooperation.'],
+ ['We understand your concerns.','Can we agree on a framework for further talks?']
+ ],
+ fr:[
+ ['Bonjour, je suis ravi(e) de vous rencontrer.','Merci d’accueillir notre délégation.'],
+ ['Nous attachons une grande importance à notre partenariat.','Nous sommes prêts à examiner les domaines de coopération.'],
+ ['Nous comprenons vos préoccupations.','Pouvons-nous convenir d’un cadre pour poursuivre les discussions ?']
+ ],
+ zh:[
+ ['您好，很高兴与您会面。','感谢您接待我们的代表团。'],
+ ['我们重视双方的伙伴关系。','我们愿意探讨合作领域。'],
+ ['我们理解贵方的关切。','我们能否就进一步会谈的框架达成一致？']
+ ],
+ ru:[
+ ['Здравствуйте, рад(а) встрече с вами.','Благодарим вас за приём нашей делегации.'],
+ ['Мы высоко ценим наше партнёрство.','Мы готовы обсудить возможные направления сотрудничества.'],
+ ['Мы понимаем ваши опасения.','Можем ли мы согласовать основу для дальнейших переговоров?']
+ ]
 };
-let country='US',n=0,completed=new Set();const $=id=>document.getElementById(id);
-Object.entries(D).forEach(([id,c])=>{let b=document.createElement('button');b.className='country';b.dataset.id=id;b.innerHTML=`<div class="flag">${c.flag}</div><h3>${c.name}</h3><small>${c.native}</small>`;b.onclick=()=>choose(id);$('countries').append(b)});
-function choose(id){country=id;n=0;completed.clear();let c=D[id];document.querySelectorAll('.country').forEach(b=>b.classList.toggle('active',b.dataset.id===id));$('courseTitle').textContent=c.name+' · language route';$('courseSub').textContent='학습 기준 언어: '+c.native+' · 추천 학습 언어';$('paths').innerHTML=c.langs.map(x=>`<div class="path">${x[0]}<small>${x[1]}</small></div>`).join('');$('why').textContent=c.why;$('tip').textContent=c.tip;render()}
-function render(){let p=D[country].p[n];$('phrase').textContent=p[0];$('translation').textContent=p[1];$('pronounce').textContent='발음 참고: '+p[2];$('note').textContent=p[3]+' · 뜻은 '+D[country].native+' 기준';$('progressText').textContent=completed.size+' / 3';$('fill').style.width=(completed.size/3*100)+'%'}
-$('next').onclick=()=>{n=(n+1)%3;render()};$('done').onclick=()=>{completed.add(n);render();$('done').textContent='완료했어요! ✓';setTimeout(()=>$('done').textContent='학습 완료 ✓',900)};
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))});choose('US');
+const banks={
+ Spanish:{label:'Spanish · Español',flag:'🇪🇸',why:'미국과 중남미의 인적·경제적 교류, 이민 및 지역 외교를 고려한 학습 후보입니다.',phrases:[
+ [['Hola, es un placer conocerle.','OH-lah, ess oon plah-SEHR koh-noh-SEHR-leh','올라, 에스 운 쁠라세르 꼬노세르레','안녕하세요, 만나 뵙게 되어 반갑습니다.','올라, 에스 운 쁠라세르 꼬노세르레'],
+ ['Gracias por recibir a nuestra delegación.','GRAH-see-ahs por reh-see-BEER ah NWES-trah deh-leh-gah-see-OHN','그라시아스 뽀르 레시비르 아 누에스트라 델레가시온','우리 대표단을 맞아 주셔서 감사합니다.','그라시아스 뽀르 레시비르 아 누에스트라 델레가시온']],
+ [['Valoramos nuestra relación de cooperación.','bah-loh-RAH-mohs NWES-trah reh-lah-see-OHN deh koh-oh-peh-rah-see-OHN','발로라모스 누에스트라 렐라시온 데 꼬오뻬라시온','우리는 양국의 협력 관계를 중요하게 생각합니다.','발로라모스 누에스트라 렐라시온 데 꼬오뻬라시온'],
+ ['Estamos dispuestos a explorar nuevas áreas de cooperación.','ess-TAH-mohs dees-PWES-tohs ah eks-ploh-RAHR NWAY-bahs AH-reh-ahs','에스타모스 디스푸에스토스 아 엑스쁠로라르 누에바스 아레아스','새로운 협력 분야를 모색할 준비가 되어 있습니다.','에스타모스 디스푸에스토스 아 엑스쁠로라르 누에바스 아레아스']],
+ [['Comprendemos sus preocupaciones.','kohm-prehn-DEH-mohs soos preh-oh-koo-pah-see-OH-nehs','꼼쁘렌데모스 수스 쁘레오꾸빠시오네스','귀국의 우려를 이해합니다.','꼼쁘렌데모스 수스 쁘레오꾸빠시오네스'],
+ ['¿Podemos acordar un marco para continuar las conversaciones?','poh-DEH-mohs ah-kor-DAHR oon MAR-koh','뽀데모스 아꼬르다르 운 마르꼬','후속 협의를 위한 틀에 합의할 수 있을까요?','뽀데모스 아꼬르다르 운 마르꼬 뻬라 꼰띠누아르 라스 꼰베르사시오네스']]
+ ]},
+ French:{label:'French · Français',flag:'🇫🇷',why:'유럽 및 프랑스어권 국가들과의 외교·문화적 교류, 다자외교에서의 프랑스어 활용을 고려한 학습 후보입니다.',phrases:[
+ [['Bonjour, je suis ravi(e) de vous rencontrer.','Hello, I am delighted to meet you.','봉주흐, 즈 스위 하비 드 부 헝꽁뜨헤','안녕하세요, 만나 뵙게 되어 반갑습니다.','봉주흐, 즈 스위 하비 드 부 헝꽁뜨헤'],
+ ['Merci d’accueillir notre délégation.','Thank you for welcoming our delegation.','메흐씨 다꿔이흐 노뜨흐 델레가씨옹','우리 대표단을 맞아 주셔서 감사합니다.','메흐씨 다꿔이흐 노뜨흐 델레가씨옹']],
+ [['Nous attachons une grande importance à notre partenariat.','We attach great importance to our partnership.','누 자따숑 윈 그헝드 앵뽀흐땅스 아 노뜨흐 빠흐뜨나히아','우리는 양국의 협력 관계를 중요하게 생각합니다.','누 자따숑 윈 그헝드 앵뽀흐땅스 아 노뜨흐 빠흐뜨나히아'],
+ ['Nous sommes prêts à examiner les possibilités de coopération.','We are ready to examine opportunities for cooperation.','누 솜 쁘헤 아 엑자미네 레 뽀씨빌리떼 드 꼬오뻬하씨옹','협력 가능성을 검토할 준비가 되어 있습니다.','누 솜 쁘헤 아 엑자미네 레 뽀씨빌리떼 드 꼬오뻬하씨옹']],
+ [['Nous comprenons vos préoccupations.','We understand your concerns.','누 꽁쁘흐농 보 쁘헤오뀌빠씨옹','귀국의 우려를 이해합니다.','누 꽁쁘흐농 보 쁘헤오뀌빠씨옹'],
+ ['Pouvons-nous convenir d’un cadre pour poursuivre les discussions ?','Can we agree on a framework to continue discussions?','뿌봉 누 꽁브니흐 덩 꺄드흐 뿌흐 뿌흐쉬브흐 레 디스뀌씨옹','후속 협의를 위한 틀에 합의할 수 있을까요?','뿌봉 누 꽁브니흐 덩 꺄드흐 뿌흐 뿌흐쉬브흐 레 디스뀌씨옹']]
+ ]},
+ Arabic:{label:'Arabic · العربية',flag:'🌙',why:'아랍어권 국가들과의 외교·경제 관계 및 중동 지역의 국제 현안을 고려한 학습 후보입니다.',phrases:[
+ [['مرحباً، يسعدني لقاؤكم.','Marhaban, yasʿudunī liqāʾukum.','마르하반, 야스아두니 리까우쿰','안녕하세요, 만나 뵙게 되어 반갑습니다.','마르하반, 야스아두니 리까우쿰'],
+ ['شكراً على استقبال وفدنا.','Shukran ʿalā istiqbāl wafdinā.','슈크란 알라 이스띠끄발 와프디나','우리 대표단을 맞아 주셔서 감사합니다.','슈크란 알라 이스띠끄발 와프디나']],
+ [['نحن نقدر شراكتنا.','Naḥnu nuqaddir sharākatinā.','나흐누 누깟디루 샤라까티나','우리는 양국의 협력 관계를 중요하게 생각합니다.','나흐누 누깟디루 샤라까티나'],
+ ['نحن مستعدون لبحث مجالات جديدة للتعاون.','Naḥnu mustaʿiddūn libaḥthi majālāt jadīdah littaʿāwun.','나흐누 무스타이둔 리바흐시 마잘라틴 자디다 릿타아운','새로운 협력 분야를 논의할 준비가 되어 있습니다.','나흐누 무스타이둔 리바흐시 마잘라틴 자디다 릿타아운']],
+ [['نتفهم مخاوفكم.','Natafahhamu makhāwifakum.','나타파함무 마하위파쿰','귀국의 우려를 이해합니다.','나타파함무 마하위파쿰'],
+ ['هل يمكننا الاتفاق على إطار لمواصلة المحادثات؟','Hal yumkinunā al-ittifāq ʿalā iṭār limuwāṣalat al-muḥādathāt?','할 윰키누나 알잇티파끄 알라 이타린 리무와살라틸 무하닫사트','후속 협의를 위한 틀에 합의할 수 있을까요?','할 윰키누나 알잇티파끄 알라 이타린 리무와살라틸 무하닫사트']]
+ ]},
+ Chinese:{label:'Chinese · 中文',flag:'🇨🇳',why:'중국과의 경제·외교 관계, 국제기구 및 다자협력에서 중국어로 소통할 필요성을 고려한 학습 후보입니다.',phrases:[
+ [['您好，很高兴与您会面。','Nín hǎo, hěn gāoxìng yǔ nín huìmiàn.','닌 하오, 헌 까오싱 위 닌 후이몐','안녕하세요, 만나 뵙게 되어 반갑습니다.','닌 하오, 헌 까오싱 위 닌 후이몐'],
+ ['感谢您接待我们的代表团。','Gǎnxiè nín jiēdài wǒmen de dàibiǎotuán.','간시에 닌 지에다이 워먼 더 따이뱌오투안','우리 대표단을 맞아 주셔서 감사합니다.','간시에 닌 지에다이 워먼 더 따이뱌오투안']],
+ [['我们重视双方的伙伴关系。','Wǒmen zhòngshì shuāngfāng de huǒbàn guānxì.','워먼 종스 슈앙팡 더 후오반 꽌시','우리는 양국의 협력 관계를 중요하게 생각합니다.','워먼 종스 슈앙팡 더 후오반 꽌시'],
+ ['我们愿意探讨新的合作领域。','Wǒmen yuànyì tàntǎo xīn de hézuò lǐngyù.','워먼 위앤이 탄타오 신 더 허쭈오 링위','새로운 협력 분야를 모색할 준비가 되어 있습니다.','워먼 위앤이 탄타오 신 더 허쭈오 링위']],
+ [['我们理解贵方的关切。','Wǒmen lǐjiě guìfāng de guānqiè.','워먼 리지에 꾸이팡 더 꽌치에','귀국의 우려를 이해합니다.','워먼 리지에 꾸이팡 더 꽌치에'],
+ ['我们能否就后续会谈的框架达成一致？','Wǒmen néngfǒu jiù hòuxù huìtán de kuàngjià dáchéng yízhì?','워먼 넝포우 지우 허우쉬 후이탄 더 쿠앙지아 다청 이즈','후속 협의를 위한 틀에 합의할 수 있을까요?','워먼 넝포우 지우 허우쉬 후이탄 더 쿠앙지아 다청 이즈']]
+ ]},
+ English:{label:'English',flag:'🇬🇧',why:'영어는 국제회의·외교문서·국제경제 활동에서 폭넓게 사용되므로 실무적 소통 능력을 기르는 학습 후보입니다.',phrases:[
+ [['Hello, it is a pleasure to meet you.','HEL-oh, it iz uh PLEZH-er tuh meet yoo.','헬로, 잇 이즈 어 플레저 투 밋 유','안녕하세요, 만나 뵙게 되어 반갑습니다.','헬로, 잇 이즈 어 플레저 투 밋 유'],
+ ['Thank you for welcoming our delegation.','THANK yoo for WEL-kuh-ming our del-uh-GAY-shun.','땡큐 포 웰커밍 아워 델리게이션','우리 대표단을 맞아 주셔서 감사합니다.','땡큐 포 웰커밍 아워 델리게이션']],
+ [['We value our partnership.','wee VAL-yoo our PART-ner-ship.','위 밸류 아워 파트너십','우리는 양국의 협력 관계를 중요하게 생각합니다.','위 밸류 아워 파트너십'],
+ ['We are ready to explore new areas of cooperation.','wee ar RED-ee tuh ik-SPLOR noo AIR-ee-uhz.','위 아 레디 투 익스플로어 뉴 에어리어즈','새로운 협력 분야를 모색할 준비가 되어 있습니다.','위 아 레디 투 익스플로어 뉴 에어리어즈']],
+ [['We understand your concerns.','wee un-der-STAND your kun-SERNZ.','위 언더스탠드 유어 컨선즈','귀국의 우려를 이해합니다.','위 언더스탠드 유어 컨선즈'],
+ ['Can we agree on a framework for further talks?','kan wee uh-GREE on uh FRAYM-wurk for FUR-ther tawks?','캔 위 어그리 온 어 프레임워크 포 퍼더 톡스','후속 협의를 위한 틀에 합의할 수 있을까요?','캔 위 어그리 온 어 프레임워크 포 퍼더 톡스']]
+ ]},
+ Russian:{label:'Russian · Русский',flag:'🇷🇺',why:'러시아어는 러시아 및 일부 유라시아 지역과의 외교·경제 협력 맥락에서 활용 가능성을 검토할 수 있는 학습 후보입니다.',phrases:[
+ [['Здравствуйте, рад(а) встрече с вами.','Zdravstvuyte, rad(a) vstreche s vami.','즈드라스트부이쩨, 라드(라) 브스트레체 스 바미','안녕하세요, 만나 뵙게 되어 반갑습니다.','즈드라스트부이쩨, 라드(라) 브스트레체 스 바미'],
+ ['Благодарим вас за приём нашей делегации.','Blagodarim vas za priyom nashey delegatsii.','블라고다림 바스 자 쁘리욤 나셰이 델리가치이','우리 대표단을 맞아 주셔서 감사합니다.','블라고다림 바스 자 쁘리욤 나셰이 델리가치이']],
+ [['Мы высоко ценим наше партнёрство.','My vysoko tsenim nashe partnyorstvo.','므이 븨소까 체님 나셰 파르트뇨르스트보','우리는 양국의 협력 관계를 중요하게 생각합니다.','므이 븨소까 체님 나셰 파르트뇨르스트보'],
+ ['Мы готовы обсудить новые направления сотрудничества.','My gotovy obsudit novyye napravleniya sotrudnichestva.','므이 가또븨 압수딧 노븨예 나쁘라블레니야 사뜨루드니체스트바','새로운 협력 분야를 논의할 준비가 되어 있습니다.','므이 가또븨 압수딧 노븨예 나쁘라블레니야 사뜨루드니체스트바']],
+ [['Мы понимаем ваши опасения.','My ponimayem vashi opaseniya.','므이 빠니마옘 바쉬 아빠세니야','귀국의 우려를 이해합니다.','므이 빠니마옘 바쉬 아빠세니야'],
+ ['Можем ли мы согласовать основу для дальнейших переговоров?','Mozhem li my soglasovat osnovu dlya dalneyshikh peregovorov?','모젬 리 므이 사글라사밧 아스노부 들랴 달네이쉬흐 뻬레가바랍','후속 협의를 위한 틀에 합의할 수 있을까요?','모젬 리 므이 사글라사밧 아스노부 들랴 달네이쉬흐 뻬레가바랍']]
+ ]},
+ Hindi:{label:'Hindi · हिन्दी',flag:'🇮🇳',why:'인도와의 경제·외교 관계 및 남아시아 지역 협력 맥락을 고려해 제시한 학습 후보입니다.',phrases:[
+ [['नमस्कार, आपसे मिलकर खुशी हुई।','Namaskār, āpse milkar khuśī huī.','나마스까르, 압세 밀까르 쿠시 후이','안녕하세요, 만나 뵙게 되어 반갑습니다.','나마스까르, 압세 밀까르 쿠시 후이'],
+ ['हमारे प्रतिनिधिमंडल का स्वागत करने के लिए धन्यवाद।','Hamāre pratinidhimaṇḍal kā svāgat karne ke lie dhanyavād.','하마레 쁘라띠니디만달 까 스와갓 까르네 께 리에 단야바드','우리 대표단을 맞아 주셔서 감사합니다.','하마레 쁘라띠니디만달 까 스와갓 까르네 께 리에 단야바드']],
+ [['हम अपनी साझेदारी को महत्व देते हैं।','Ham apnī sājhedārī ko mahatva dete hain.','함 압니 사제다리 꼬 마하뜨바 데떼 하인','우리는 양국의 협력 관계를 중요하게 생각합니다.','함 압니 사제다리 꼬 마하뜨바 데떼 하인'],
+ ['हम सहयोग के नए क्षेत्रों पर चर्चा करने के लिए तैयार हैं।','Ham sahyog ke nae kṣetroṃ par carcā karne ke lie taiyār hain.','함 사효그 께 나에 크셰뜨롱 빠르 짜르짜 까르네 께 리에 타이야르 하인','새로운 협력 분야를 논의할 준비가 되어 있습니다.','함 사효그 께 나에 크셰뜨롱 빠르 짜르짜 까르네 께 리에 타이야르 하인']],
+ [['हम आपकी चिंताओं को समझते हैं।','Ham āpkī cintāoṃ ko samajhte hain.','함 압끼 친따옹 꼬 사마즈떼 하인','귀국의 우려를 이해합니다.','함 압끼 친따옹 꼬 사마즈떼 하인'],
+ ['क्या हम आगे की बातचीत के लिए एक रूपरेखा पर सहमत हो सकते हैं?','Kyā ham āge kī bātcīt ke lie ek rūprekhā par sahmat ho sakte hain?','꺄 함 아게 끼 바뜨칫 께 리에 에끄 루쁘레카 빠르 사흐맛 호 사끄떼 하인','후속 협의를 위한 틀에 합의할 수 있을까요?','꺄 함 아게 끼 바뜨칫 께 리에 에끄 루쁘레카 빠르 사흐맛 호 사끄떼 하인']]
+ ]}
+};
+const countries={
+ US:{flag:'🇺🇸',name:'United States',native:'English',nativeCode:'en',langs:['Spanish','Chinese'],why:'미국과 중남미의 인적·경제적 교류, 이민 및 지역 외교를 고려한 학습 후보입니다.'},
+ UK:{flag:'🇬🇧',name:'United Kingdom',native:'English',nativeCode:'en',langs:['French','Arabic'],why:'유럽 및 프랑스어권 국가들과의 외교·문화적 교류, 중동·아랍어권과의 국제 관계를 고려한 학습 후보입니다.'},
+ FR:{flag:'🇫🇷',name:'France',native:'Français',nativeCode:'fr',langs:['Arabic','Chinese'],why:'프랑스어권 및 아랍어권 지역과의 역사적·외교적 관계, 중국과의 경제·외교 관계를 고려한 학습 후보입니다.'},
+ CN:{flag:'🇨🇳',name:'China',native:'中文',nativeCode:'zh',langs:['English','Russian'],why:'영어의 국제 외교·경제 활동에서의 활용도와 러시아와의 외교·지역 협력 맥락을 고려한 학습 후보입니다.'},
+ RU:{flag:'🇷🇺',name:'Russia',native:'Русский',nativeCode:'ru',langs:['Chinese','Hindi'],why:'중국과의 인접성 및 경제·외교 협력, 인도와의 관계를 고려한 학습 후보입니다.'}
+};
+let country='US',language='Spanish',stage=0,completed={};
+const $=id=>document.getElementById(id);
+Object.entries(countries).forEach(([id,c])=>{const b=document.createElement('button');b.className='country';b.dataset.id=id;b.innerHTML=`<div class="flag">${c.flag}</div><h3>${c.name}</h3><small>${c.native}</small>`;b.onclick=()=>chooseCountry(id);$('countries').append(b)});
+function chooseCountry(id){country=id;language=countries[id].langs[0];stage=0;document.querySelectorAll('.country').forEach(b=>b.classList.toggle('active',b.dataset.id===id));render()}
+function chooseLanguage(name){language=name;stage=0;render()}
+function render(){
+ const c=countries[country],bank=banks[language],key=country+'_'+language;
+ $('courseTitle').textContent=c.name+' · language route';
+ $('courseSub').textContent='학습자 기준 자국어: '+c.native+' · 추천 학습 언어 선택';
+ $('paths').innerHTML=c.langs.map(l=>`<button class="path ${l===language?'active':''}" data-lang="${l}">${banks[l].flag} ${l}<small>${banks[l].label}</small></button>`).join('');
+ document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>chooseLanguage(b.dataset.lang));
+ $('stages').innerHTML=stageNames.map((s,i)=>`<button class="stage ${i===stage?'active':''}" data-stage="${i}"><span>0${i+1}</span>${s.name}</button>`).join('');
+ document.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{stage=Number(b.dataset.stage);render()});
+ const s=stageNames[stage];$('mission').textContent='MISSION 0'+(stage+1)+' · '+s.en;$('level').textContent=s.level;$('stageTitle').textContent=s.name;$('stageDesc').textContent=s.desc;
+ const phrases=bank.phrases[stage];
+ $('phrases').innerHTML=phrases.map((p,i)=>{const meaning=translations[c.nativeCode][stage][i];return `<article class="phrase-card"><div class="phrase-num">EXPRESSION 0${i+1}</div><div class="target">${p[0]}</div><div class="details"><div class="detail"><div class="detail-label">자국어 뜻 · ${c.native}</div><div class="detail-value">${meaning}</div></div><div class="detail"><div class="detail-label">자국어 기준 발음 가이드</div><div class="detail-value">${p[1]}</div><div class="detail-pron">학습 대상 표현을 자국어 문자로 읽기 쉽게 옮긴 참고 표기</div></div><div class="detail ko"><div class="detail-label">한국어 뜻</div><div class="detail-value">${p[3]}</div></div><div class="detail ko"><div class="detail-label">한국어 발음</div><div class="detail-value">${p[4]}</div><div class="detail-pron">실제 발음과 차이가 있을 수 있는 학습 보조 표기</div></div></div></article>`}).join('');
+ $('why').textContent=c.why+' '+bank.why;
+ $('tip').textContent='각 표현마다 원어 문장, 자국어 뜻, 자국어식 발음 가이드, 한국어 뜻과 발음을 함께 비교하세요. 발음 표기는 초급 학습을 돕는 근사치입니다.';
+ const done=completed[key]||new Set();$('progressText').textContent=done.size+' / 3';$('fill').style.width=(done.size/3*100)+'%';
+ $('done').textContent=done.has(stage)?'이 단계 완료 ✓':'이 단계 학습 완료 ✓';
+ $('prev').disabled=stage===0;$('prev').style.opacity=stage===0?'.4':'1';$('next').disabled=stage===2;$('next').style.opacity=stage===2?'.4':'1';
+}
+$('done').onclick=()=>{const key=country+'_'+language;if(!completed[key])completed[key]=new Set();completed[key].add(stage);render()};
+$('prev').onclick=()=>{if(stage>0){stage--;render()}};
+$('next').onclick=()=>{if(stage<2){stage++;render()}};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))});
+chooseCountry('US');
 </script></body></html>
